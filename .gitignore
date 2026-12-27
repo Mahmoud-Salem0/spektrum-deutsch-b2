@@ -1,0 +1,22 @@
+# Never commit copyrighted textbook PDFs or raw full-page OCR dumps
+*.pdf
+*.PDF
+pages_ocr.jsonl
+ocr_output/
+
+# Never commit secrets, tokens, or local environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials*.json
+token*.json
+
+# OS & temporary artifacts
+.DS_Store
+Thumbs.db
+backups/
+node_modules/
+*.tmp
+*.log
