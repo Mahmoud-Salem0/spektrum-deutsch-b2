@@ -87,6 +87,27 @@ test('2.2 Complete B2 content: 36 trilingual grammar modules, 100 verbs, 30 mock
   }
 });
 
+test('2.3 V3.1 Wortschatz contextual sentences: 100% coverage (1,142/1,142), clean DE/EN/AR & source provenance', () => {
+  assert.strictEqual(DATA.meta?.version, '3.1.0', 'Expected DATA.meta.version === 3.1.0');
+  let missing = 0, badTier = 0, dblPunct = 0, fffd = 0, pres = 0, unbal = 0;
+  for (const v of DATA.vocab) {
+    if (!v.exDe || !v.exEn || !v.exAr || !v.exSrc) missing++;
+    if (!['source', 'textbook', 'b2'].includes(v.exTier)) badTier++;
+    if (/\.\.|!!|\?\?/.test(v.exDe || '')) dblPunct++;
+    for (const s of [v.exDe || '', v.exEn || '', v.exAr || '']) {
+      if (s.includes('\ufffd')) fffd++;
+      if (/[\ufb50-\ufdff\ufe70-\ufeff]/.test(s)) pres++;
+    }
+    if (((v.exAr || '').match(/\(/g) || []).length !== ((v.exAr || '').match(/\)/g) || []).length) unbal++;
+  }
+  assert.strictEqual(missing, 0, `${missing} entries missing example sentence fields`);
+  assert.strictEqual(badTier, 0, `${badTier} entries with invalid exTier`);
+  assert.strictEqual(dblPunct, 0, `${dblPunct} entries with double punctuation`);
+  assert.strictEqual(fffd, 0, `${fffd} U+FFFD in examples`);
+  assert.strictEqual(pres, 0, `${pres} Arabic presentation forms in examples`);
+  assert.strictEqual(unbal, 0, `${unbal} unbalanced parens in Arabic examples`);
+});
+
 // 3. Application & JS Syntax Validation
 test('3.1 Embedded JavaScript compiles cleanly with zero syntax errors', () => {
   const m = html.match(/<script[^>]*>([\s\S]*?)<\/script>/);
@@ -94,10 +115,17 @@ test('3.1 Embedded JavaScript compiles cleanly with zero syntax errors', () => {
   new Function(m[1]);
 });
 
-test('3.2 Core interactive features present (Multi-Chapter Bar, Audio Pause/Resume/Stop, Kontext-Tutor, Syllabus)', () => {
+test('3.2 Regression: Core v3.0 interactive features intact (Multi-Chapter Bar, Audio Pause/Resume/Stop, Kontext-Tutor, Syllabus)', () => {
   for (const needle of ['id="chapterBar"', 'id="audioPlayerBar"', 'btnAudioPauseResume', 'btnAudioStop', 'function renderTutor()', 'function queryGroundedTutor(', 'function openChapterSyllabus(', 'data-ch-select', 'data-syllabus-ch']) {
     assert.ok(html.includes(needle), `Missing feature marker: ${needle}`);
   }
+});
+
+test('3.3 V3.1 Wortschatz UI, trusted references & Anki CSV export verified', () => {
+  for (const needle of ['btnToggleVocabEx', 'data-lookup-vocab', 'vocabShowExamples', 'Example_DE,Example_EN,Example_AR,Example_Source', 'DATA.references.map', 'v3.1']) {
+    assert.ok(html.includes(needle), `Missing v3.1 marker: ${needle}`);
+  }
+  assert.ok((DATA.references?.length || 0) >= 5, 'Expected >=5 trusted references in DATA.references');
 });
 
 // 4. Security & Privacy Tests
