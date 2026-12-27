@@ -1,0 +1,2627 @@
+{
+  "meta": {
+    "book": "Spektrum Deutsch B2 (SCHUBERT-Verlag, 2021)",
+    "totalPages": 321,
+    "processedPages": 321,
+    "coveragePct": 100,
+    "failedPages": 0,
+    "emptyPages": 0,
+    "totalChars": 922860,
+    "totalWords": 137744,
+    "totalUmlauts": 13205,
+    "verifiedDate": "2026-12-27",
+    "ocrEngine": "Windows.Media.Ocr (de-DE, 6 parallel workers)"
+  },
+  "sections": {
+    "frontMatter": {
+      "pages": "S. 1–8",
+      "count": 8
+    },
+    "chapters": {
+      "pages": "S. 9–270",
+      "count": 262
+    },
+    "uebungstest": {
+      "pages": "S. 271–280",
+      "count": 10
+    },
+    "strukturen": {
+      "pages": "S. 281–293",
+      "count": 13
+    },
+    "loesungen": {
+      "pages": "S. 294–321",
+      "count": 28
+    }
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Über den Umgang mit der Zeit",
+      "en": "Dealing with Time",
+      "ar": "التعامل مع الوقت",
+      "pages": "S. 9–30",
+      "startPage": 9,
+      "endPage": 30,
+      "pageCount": 22,
+      "loesungPage": 294,
+      "chars": 49467,
+      "umlauts": 672,
+      "objectives": [
+        "Über den Umgang mit",
+        "Sich und andere vorstellen",
+        "Hör- und Lesetexte zu den Themen Alltag, Warten",
+        "und Comics verstehen und wiedergeben",
+        "Über den eigenen Alltag mündlich und schriftlich",
+        "Über die Themen Warten und Zeitverschwendung",
+        "Empfehlungen zum Zeitmanagement formulieren",
+        "Ein Interview über Lesegewohnheiten führen"
+      ],
+      "units": [
+        {
+          "num": 1,
+          "title": "Partnerinterview: Sich kennenlernen",
+          "page": 9,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 2,
+          "title": "Aus dem Alltag berühmter Künstler",
+          "page": 9,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 3,
+          "title": "Tätigkeiten im Alltag",
+          "page": 11,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 4,
+          "title": "Strukturen: Vergangenheitsformen der Verben",
+          "page": 12,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 7,
+          "title": "Textarbeit",
+          "page": 13,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 10,
+          "title": "Tipps zum Zeitmanagement",
+          "page": 15,
+          "skills": [
+            "Sprechen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 10,
+          "title": "Zeitschrift, die vollständig in Farbe gedruckt",
+          "page": 17,
+          "skills": [
+            "Lesen",
+            "Hören"
+          ]
+        },
+        {
+          "num": 12,
+          "title": "Comics",
+          "page": 17,
+          "skills": [
+            "Lesen",
+            "Hören"
+          ]
+        },
+        {
+          "num": 13,
+          "title": "Textarbeit",
+          "page": 17,
+          "skills": [
+            "Lesen",
+            "Hören"
+          ]
+        },
+        {
+          "num": 20,
+          "title": "Bedenken wurde Micky Maus im Laufe der Zeit",
+          "page": 17,
+          "skills": [
+            "Lesen",
+            "Hören"
+          ]
+        },
+        {
+          "num": 30,
+          "title": "Maus, obwohl die",
+          "page": 17,
+          "skills": [
+            "Lesen",
+            "Hören"
+          ]
+        },
+        {
+          "num": 4,
+          "title": "Die deutsche Ausgabe",
+          "page": 18,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 14,
+          "title": "Comics in Ihrem Heimatland",
+          "page": 18,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 15,
+          "title": "Forumsbeitrag",
+          "page": 19,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 16,
+          "title": "Strukturen: Konzessivangaben",
+          "page": 19,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 17,
+          "title": "Bekannte Bücher",
+          "page": 20,
+          "skills": [
+            "Lesen",
+            "Sprechen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 18,
+          "title": "Ihre Buchempfehlung",
+          "page": 22,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 19,
+          "title": "Einige humorvolle Gedichte",
+          "page": 22,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Vertiefungsteil (Kapitel 1)",
+          "page": 23,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Abschlusstest (Kapitel 1)",
+          "page": 27,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Übersichten (Kapitel 1)",
+          "page": 28,
+          "skills": [
+            "Wortschatz"
+          ]
+        }
+      ],
+      "skillCounts": {
+        "Lesen": 18,
+        "Hören": 11,
+        "Schreiben": 7,
+        "Sprechen": 13,
+        "Grammatik": 13,
+        "Wortschatz": 11,
+        "Prüfung/Test": 5
+      }
+    },
+    {
+      "id": 2,
+      "title": "Berufliche Tätigkeiten",
+      "en": "Professional Activities",
+      "ar": "الأنشطة المهنية",
+      "pages": "S. 31–52",
+      "startPage": 31,
+      "endPage": 52,
+      "pageCount": 22,
+      "loesungPage": 295,
+      "chars": 55668,
+      "umlauts": 844,
+      "objectives": [
+        "Berufliche Tätigkeiten",
+        "Über den eigenen Beruf, Erfahrungen und Wünsche",
+        "Hör- und Lesetexte zu den Themen Berufsporträts,",
+        "Umgang mit Fehlern, Zufriedenheit von Mitarbeitern",
+        "und Bewerbung verstehen und wiedergeben",
+        "Einen Forumsbeitrag zum Thema Berufliche",
+        "Tätigkeiten verfassen",
+        "Über den Umgang mit Fehlern und Zufriedenheits-"
+      ],
+      "units": [
+        {
+          "num": 1,
+          "title": "Gruppendiskussion: Berufsleben",
+          "page": 31,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 2,
+          "title": "Berufsporträts",
+          "page": 31,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 5,
+          "title": "Strukturen: Modalverben in der Vergangenheit",
+          "page": 34,
+          "skills": [
+            "Lesen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 6,
+          "title": "Fehler machen",
+          "page": 34,
+          "skills": [
+            "Lesen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 7,
+          "title": "Nur wer nichts macht, macht keine Fehler",
+          "page": 35,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 8,
+          "title": "Textarbeit",
+          "page": 36,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Wortschatz"
+          ]
+        },
+        {
+          "num": 9,
+          "title": "Empfehlungen: Ihre Ratschläge für Vorgesetzte",
+          "page": 37,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 10,
+          "title": "Strukturen: Nachträgliche Empfehlungen und Kritik",
+          "page": 37,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 11,
+          "title": "Berufliche Telefongespräche und E-Mails",
+          "page": 38,
+          "skills": [
+            "Hören",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 12,
+          "title": "Zwei Telefongespräche",
+          "page": 39,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 13,
+          "title": "Strukturen: Höflichkeit",
+          "page": 39,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 14,
+          "title": "Wortschatz zum Telefonieren",
+          "page": 40,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 15,
+          "title": "Partnerarbeit: Telefongespräch",
+          "page": 40,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 16,
+          "title": "E-Mails",
+          "page": 40,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 17,
+          "title": "Warum Mitarbeiter unzufrieden sind",
+          "page": 41,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 18,
+          "title": "Strukturen: Kausalangaben",
+          "page": 41,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 19,
+          "title": "Sich bewerben",
+          "page": 43,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 21,
+          "title": "Bewerbungsanschreiben",
+          "page": 44,
+          "skills": [
+            "Hören",
+            "Wortschatz"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Vertiefungsteil (Kapitel 2)",
+          "page": 45,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Abschlusstest (Kapitel 2)",
+          "page": 49,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Übersichten (Kapitel 2)",
+          "page": 50,
+          "skills": [
+            "Wortschatz"
+          ]
+        }
+      ],
+      "skillCounts": {
+        "Lesen": 16,
+        "Hören": 15,
+        "Schreiben": 9,
+        "Sprechen": 11,
+        "Grammatik": 13,
+        "Wortschatz": 7,
+        "Prüfung/Test": 5
+      }
+    },
+    {
+      "id": 3,
+      "title": "Konsum und seine Folgen",
+      "en": "Consumption and Its Consequences",
+      "ar": "الاستهلاك وعواقبه",
+      "pages": "S. 53–74",
+      "startPage": 53,
+      "endPage": 74,
+      "pageCount": 22,
+      "loesungPage": 298,
+      "chars": 50604,
+      "umlauts": 748,
+      "objectives": [
+        "Konsum und seine Folgen",
+        "Über Einkaufen und Konsumprodukte sprechen",
+        "Hör- und Lesetexte zu den Themen Minimalismus,",
+        "die Kehrseite des Konsums und Lebensmittel-",
+        "verpackungen verstehen und wiedergeben",
+        "Eine Pro-und-Kontra-Diskussion über Minimalismus",
+        "Einen Forumsbeitrag zum Thema Minimalismus",
+        "Folgen einer Handlung mithilfe verschiedener"
+      ],
+      "units": [
+        {
+          "num": 1,
+          "title": "Einkaufen",
+          "page": 53,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 2,
+          "title": "Die Unordnung der Dinge",
+          "page": 54,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 3,
+          "title": "Minimalismus",
+          "page": 55,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 4,
+          "title": "Strukturen: Indefinitpronomen",
+          "page": 57,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 5,
+          "title": "Meinungsäußerung",
+          "page": 57,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 6,
+          "title": "Die Kehrseite des Konsums",
+          "page": 58,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 10,
+          "title": "Für die meisten Menschen bedeutet zunehmen-",
+          "page": 58,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 7,
+          "title": "Textarbeit",
+          "page": 59,
+          "skills": [
+            "Lesen",
+            "Hören"
+          ]
+        },
+        {
+          "num": 8,
+          "title": "Strukturen: Konsekutivangaben",
+          "page": 60,
+          "skills": [
+            "Lesen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 10,
+          "title": "Plastikmüll und neue Alternativen in der Lebensmittelindustrie",
+          "page": 62,
+          "skills": [
+            "Lesen"
+          ]
+        },
+        {
+          "num": 15,
+          "title": "Während die meisten Ge-",
+          "page": 62,
+          "skills": [
+            "Lesen"
+          ]
+        },
+        {
+          "num": 30,
+          "title": "Folgen für unsere Gesundheit",
+          "page": 62,
+          "skills": [
+            "Lesen"
+          ]
+        },
+        {
+          "num": 11,
+          "title": "Rätsel: Plastikmüll",
+          "page": 63,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 12,
+          "title": "Strukturen: Passiv und Passiversatzformen",
+          "page": 63,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 13,
+          "title": "Ideen für „grünen Konsum\": Dinge richtig und nachhaltig nutzen",
+          "page": 65,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 14,
+          "title": "Strukturierung eines Vortrags: Konsum und seine Folgen",
+          "page": 66,
+          "skills": [
+            "Lesen",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 15,
+          "title": "Diskussion: Ein neues Schulfach",
+          "page": 66,
+          "skills": [
+            "Lesen",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Vertiefungsteil (Kapitel 3)",
+          "page": 67,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 1,
+          "title": "Der Redner untersuchte",
+          "page": 69,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 3,
+          "title": "Beim Onlineshopping",
+          "page": 69,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 5,
+          "title": "Junge Menschen gehen davon aus, dass",
+          "page": 69,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Abschlusstest (Kapitel 3)",
+          "page": 71,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        }
+      ],
+      "skillCounts": {
+        "Lesen": 15,
+        "Schreiben": 8,
+        "Sprechen": 6,
+        "Grammatik": 12,
+        "Hören": 5,
+        "Wortschatz": 10,
+        "Prüfung/Test": 5
+      }
+    },
+    {
+      "id": 4,
+      "title": "Städte und Gebäude",
+      "en": "Cities and Buildings",
+      "ar": "المدن والمباني",
+      "pages": "S. 75–96",
+      "startPage": 75,
+      "endPage": 96,
+      "pageCount": 22,
+      "loesungPage": 300,
+      "chars": 51522,
+      "umlauts": 933,
+      "objectives": [
+        "Städte und Gebäude",
+        "Hör- und Lesetexte zu den Themen Städte, Gebäude",
+        "und Wohnungseinrichtung verstehen und wieder-",
+        "Über Städte (Traumstadt/Heimatstadt) mündlich",
+        "und schriftlich berichten",
+        "Ein berühmtes Gebäude oder einen Architekten/",
+        "Künstler vorstellen",
+        "Eine Wohnungsanzeige lesen und verstehen"
+      ],
+      "units": [
+        {
+          "num": 2,
+          "title": "Strukturen: Adjektivkomparation und Vergleiche",
+          "page": 77,
+          "skills": [
+            "Lesen",
+            "Grammatik",
+            "Wortschatz"
+          ]
+        },
+        {
+          "num": 4,
+          "title": "Textarbeit",
+          "page": 79,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 5,
+          "title": "Strukturen: Relativsätze",
+          "page": 81,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 6,
+          "title": "Strukturen: Relativsätze mit lokalen Angaben",
+          "page": 81,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 9,
+          "title": "Wohnungssuche",
+          "page": 83,
+          "skills": [
+            "Lesen",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 11,
+          "title": "Wohnungseinrichtung",
+          "page": 84,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 12,
+          "title": "Textarbeit",
+          "page": 86,
+          "skills": [
+            "Lesen"
+          ]
+        },
+        {
+          "num": 13,
+          "title": "Strukturen: Adversativangaben",
+          "page": 87,
+          "skills": [
+            "Lesen",
+            "Grammatik",
+            "Wortschatz"
+          ]
+        },
+        {
+          "num": 15,
+          "title": "E-Mail: Eine neue Einrichtung fürs Büro",
+          "page": 88,
+          "skills": [
+            "Hören",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Vertiefungsteil (Kapitel 4)",
+          "page": 89,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Abschlusstest (Kapitel 4)",
+          "page": 93,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Übersichten (Kapitel 4)",
+          "page": 94,
+          "skills": [
+            "Wortschatz"
+          ]
+        }
+      ],
+      "skillCounts": {
+        "Lesen": 14,
+        "Hören": 7,
+        "Sprechen": 8,
+        "Grammatik": 10,
+        "Wortschatz": 12,
+        "Schreiben": 4,
+        "Prüfung/Test": 5
+      }
+    },
+    {
+      "id": 5,
+      "title": "Risiken und Nebenwirkungen",
+      "en": "Risks and Side Effects (Health)",
+      "ar": "المخاطر والآثار الجانبية (الصحة)",
+      "pages": "S. 97–118",
+      "startPage": 97,
+      "endPage": 118,
+      "pageCount": 22,
+      "loesungPage": 302,
+      "chars": 53590,
+      "umlauts": 731,
+      "objectives": [
+        "Über Gesundheit und medizinische Betreuung",
+        "Hör- und Lesetexte zu den Themen: Der informierte",
+        "Patient, Risiken und Nebenwirkungen, Zu wenig Be-",
+        "wegung und E-Sport verstehen und wiedergeben",
+        "Einen literarischen Text lesen und verstehen",
+        "Wortschatz zum Thema Körperteile wiederholen und",
+        "einige Redewendungen kennenlernen",
+        "Über Sport und sportliche Aktivitäten berichten"
+      ],
+      "units": [
+        {
+          "num": 1,
+          "title": "Gesundheit und Gesundheitssystem",
+          "page": 97,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 2,
+          "title": "Der informierte Patient",
+          "page": 98,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 3,
+          "title": "Textarbeit",
+          "page": 99,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 4,
+          "title": "Strukturen: Finalangaben",
+          "page": 100,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 1,
+          "title": "Mediziner gehen davon aus, dass generell 20 bis",
+          "page": 101,
+          "skills": [
+            "Lesen",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 2,
+          "title": "Diese sogenannten Nebenwirkungen wurden in",
+          "page": 101,
+          "skills": [
+            "Lesen",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 3,
+          "title": "Die Forscher wollten herausfinden, ob man bei",
+          "page": 101,
+          "skills": [
+            "Lesen",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 4,
+          "title": "Das Ergebnis: Die Probanden, die Stress für ne-",
+          "page": 101,
+          "skills": [
+            "Lesen",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 8,
+          "title": "Körperteile",
+          "page": 103,
+          "skills": [
+            "Lesen",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 9,
+          "title": "Klassenspaziergang: Bewegung und Sport",
+          "page": 104,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 10,
+          "title": "Sport im Alltag",
+          "page": 104,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 11,
+          "title": "Lebenslauf Horst Evers",
+          "page": 106,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 12,
+          "title": "Diskussion: Der „innere Schweinehund\"",
+          "page": 106,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 13,
+          "title": "Eine persönliche E-Mail schreiben",
+          "page": 106,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 14,
+          "title": "Zu wenig Bewegung",
+          "page": 107,
+          "skills": [
+            "Lesen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 15,
+          "title": "Strukturen: Vermutungen ausdrücken",
+          "page": 107,
+          "skills": [
+            "Lesen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 16,
+          "title": "Strukturen: Vermutungen mit Modalverben und werden in der Gegenwart",
+          "page": 108,
+          "skills": [
+            "Lesen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 17,
+          "title": "Sport ohne Sport: E-Sport",
+          "page": 109,
+          "skills": [
+            "Lesen",
+            "Sprechen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 18,
+          "title": "Computerspiele",
+          "page": 110,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Vertiefungsteil (Kapitel 5)",
+          "page": 111,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Abschlusstest (Kapitel 5)",
+          "page": 115,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Übersichten (Kapitel 5)",
+          "page": 116,
+          "skills": [
+            "Wortschatz"
+          ]
+        }
+      ],
+      "skillCounts": {
+        "Lesen": 15,
+        "Hören": 8,
+        "Schreiben": 5,
+        "Sprechen": 11,
+        "Grammatik": 11,
+        "Wortschatz": 6,
+        "Prüfung/Test": 5
+      }
+    },
+    {
+      "id": 6,
+      "title": "Lernen und studieren",
+      "en": "Learning and Studying",
+      "ar": "التعلم والدراسة الجامعية",
+      "pages": "S. 119–140",
+      "startPage": 119,
+      "endPage": 140,
+      "pageCount": 22,
+      "loesungPage": 304,
+      "chars": 50191,
+      "umlauts": 678,
+      "objectives": [
+        "Lernen und studieren",
+        "Über die eigene Schulzeit und die Zeit danach",
+        "Einen Beitrag über Rituale am ersten Schultag",
+        "Hör- und Lesetexte zu den Themen Studierende",
+        "berichten, Lerntipps und Studieren in der Schweiz",
+        "verstehen und wiedergeben",
+        "Über Erfahrungen beim Lernen berichten und Tipps",
+        "Eine Pro-und-Kontra-Diskussion über verschiedene"
+      ],
+      "units": [
+        {
+          "num": 1,
+          "title": "Schulzeit",
+          "page": 119,
+          "skills": [
+            "Lesen",
+            "Sprechen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 3,
+          "title": "Studierende berichten",
+          "page": 121,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 4,
+          "title": "Lerntipps",
+          "page": 122,
+          "skills": [
+            "Lesen",
+            "Wortschatz"
+          ]
+        },
+        {
+          "num": 2,
+          "title": "Rechtswissenschaften",
+          "page": 124,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 3,
+          "title": "Germanistik",
+          "page": 124,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 4,
+          "title": "Allgemeinmedizin",
+          "page": 124,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 7,
+          "title": "Partnerarbeit: Irreale Bedingungen",
+          "page": 124,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 8,
+          "title": "Studieren in der Schweiz",
+          "page": 124,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 5,
+          "title": "Technische",
+          "page": 125,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 10,
+          "title": "Partnerarbeit: Pro-und-Kontra-Diskussion",
+          "page": 127,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 12,
+          "title": "Bewerbung um ein Masterstudium an der Universität Basel",
+          "page": 129,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 13,
+          "title": "Lebenslauf",
+          "page": 130,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Vertiefungsteil (Kapitel 6)",
+          "page": 133,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Abschlusstest (Kapitel 6)",
+          "page": 137,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Übersichten (Kapitel 6)",
+          "page": 138,
+          "skills": [
+            "Wortschatz"
+          ]
+        }
+      ],
+      "skillCounts": {
+        "Lesen": 16,
+        "Sprechen": 9,
+        "Grammatik": 10,
+        "Wortschatz": 12,
+        "Hören": 7,
+        "Schreiben": 6,
+        "Prüfung/Test": 5
+      }
+    },
+    {
+      "id": 7,
+      "title": "Unterwegs",
+      "en": "On the Road (Travel & Mobility)",
+      "ar": "أثناء التنقل والسفر",
+      "pages": "S. 141–162",
+      "startPage": 141,
+      "endPage": 162,
+      "pageCount": 22,
+      "loesungPage": 306,
+      "chars": 53856,
+      "umlauts": 679,
+      "objectives": [
+        "Texte über Sehenswürdigkeiten lesen und verstehen,",
+        "eine Auswahl treffen und begründen und eine",
+        "Sehenswürdigkeit präsentieren",
+        "Hör- und Lesetexte zu den Themen Reisetrends, Rei-",
+        "se- und Geschäftsbedingungen, Reiseblogs, Arbeiten",
+        "im Ausland und Eine Reise zum Mars verstehen und",
+        "Über Reisetrends und persönliche Reiseerfahrungen",
+        "Ein Bewerbungsschreiben an die NASA verfassen"
+      ],
+      "units": [
+        {
+          "num": 1,
+          "title": "Sehenswürdigkeiten in Deutschland, Österreich und der Schweiz",
+          "page": 141,
+          "skills": [
+            "Lesen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 4,
+          "title": "Reisetrends",
+          "page": 144,
+          "skills": [
+            "Lesen",
+            "Sprechen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 6,
+          "title": "Reisebericht",
+          "page": 146,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 7,
+          "title": "Reise- und Geschäftsbedingungen",
+          "page": 146,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 10,
+          "title": "Einige Zeit im Ausland",
+          "page": 149,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 11,
+          "title": "Arbeits- und Praktikumsaufenthalte im Ausland",
+          "page": 149,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 12,
+          "title": "Persönliche Erfahrungen",
+          "page": 150,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 13,
+          "title": "Strukturen: Nationalitätenbezeichnungen",
+          "page": 151,
+          "skills": [
+            "Lesen",
+            "Sprechen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 14,
+          "title": "Strukturen: n-Deklination maskuliner Nomen",
+          "page": 151,
+          "skills": [
+            "Lesen",
+            "Sprechen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 10,
+          "title": "Stellenanzeige hat sie in einer künstlerischen",
+          "page": 152,
+          "skills": [
+            "Lesen",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 15,
+          "title": "Der Mars braucht dich",
+          "page": 152,
+          "skills": [
+            "Lesen",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 16,
+          "title": "Bewerbungsbrief an die NASA",
+          "page": 153,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 17,
+          "title": "Meinungsäußerung: Urlaubsreisen ins All",
+          "page": 154,
+          "skills": [
+            "Lesen",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 18,
+          "title": "Eine Kurzgeschichte",
+          "page": 154,
+          "skills": [
+            "Lesen",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Vertiefungsteil (Kapitel 7)",
+          "page": 155,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Abschlusstest (Kapitel 7)",
+          "page": 159,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Übersichten (Kapitel 7)",
+          "page": 160,
+          "skills": [
+            "Wortschatz"
+          ]
+        }
+      ],
+      "skillCounts": {
+        "Lesen": 20,
+        "Grammatik": 14,
+        "Schreiben": 5,
+        "Sprechen": 11,
+        "Wortschatz": 11,
+        "Hören": 5,
+        "Prüfung/Test": 5
+      }
+    },
+    {
+      "id": 8,
+      "title": "Lebensmittel und Ernährung",
+      "en": "Food and Nutrition",
+      "ar": "المواد الغذائية والتغذية",
+      "pages": "S. 163–184",
+      "startPage": 163,
+      "endPage": 184,
+      "pageCount": 22,
+      "loesungPage": 308,
+      "chars": 55834,
+      "umlauts": 806,
+      "objectives": [
+        "Über Essen, Essgewohnheiten und gesunde",
+        "Ernährung sprechen",
+        "Hör- und Lesetexte zu den Themen Zuverlässigkeit",
+        "wissenschaftlicher Studien, Ernährung, Insekten als",
+        "Lebensmittel und ein Urteil des Bayerischen Amts-",
+        "gerichts verstehen und wiedergeben",
+        "Einen Vortrag über Ernährung halten",
+        "Eine Grafik zum Thema Lebensmittelverschwendung"
+      ],
+      "units": [
+        {
+          "num": 1,
+          "title": "Diskussion",
+          "page": 163,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 3,
+          "title": "Textarbeit",
+          "page": 164,
+          "skills": [
+            "Lesen",
+            "Hören"
+          ]
+        },
+        {
+          "num": 4,
+          "title": "Gesicherte Erkenntnisse",
+          "page": 166,
+          "skills": [
+            "Lesen",
+            "Sprechen",
+            "Wortschatz"
+          ]
+        },
+        {
+          "num": 5,
+          "title": "Strukturen: Modalangaben",
+          "page": 167,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 6,
+          "title": "Ernährung heute",
+          "page": 168,
+          "skills": []
+        },
+        {
+          "num": 10,
+          "title": "Fakten und Zahlen: Lebensmittel im Müll von Privathaushalten",
+          "page": 170,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 11,
+          "title": "Das Urteil eines Amtsgerichts in Bayern",
+          "page": 171,
+          "skills": [
+            "Lesen",
+            "Wortschatz"
+          ]
+        },
+        {
+          "num": 20,
+          "title": "Verurteilung zu einer Geldstrafe von jeweils 225 Euro unter Vorbehalt be-",
+          "page": 171,
+          "skills": [
+            "Lesen",
+            "Wortschatz"
+          ]
+        },
+        {
+          "num": 12,
+          "title": "Gruppenarbeit: Maßnahmen gegen das Wegwerfen von Lebensmitteln",
+          "page": 173,
+          "skills": [
+            "Lesen",
+            "Sprechen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 13,
+          "title": "Strukturen: Rektion der Verben: Direkter Kasus",
+          "page": 173,
+          "skills": [
+            "Lesen",
+            "Sprechen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 14,
+          "title": "Kulinarische Spezialitäten",
+          "page": 174,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 15,
+          "title": "Klassenspaziergang: Exotisches Essen",
+          "page": 175,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 16,
+          "title": "Insekten im Anflug",
+          "page": 175,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 17,
+          "title": "Strukturen: Die Wortstellung im Mittelfeld",
+          "page": 176,
+          "skills": [
+            "Lesen",
+            "Grammatik",
+            "Wortschatz"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Vertiefungsteil (Kapitel 8)",
+          "page": 177,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Abschlusstest (Kapitel 8)",
+          "page": 181,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Übersichten (Kapitel 8)",
+          "page": 182,
+          "skills": [
+            "Wortschatz"
+          ]
+        }
+      ],
+      "skillCounts": {
+        "Lesen": 17,
+        "Hören": 6,
+        "Schreiben": 6,
+        "Sprechen": 6,
+        "Grammatik": 12,
+        "Wortschatz": 8,
+        "Prüfung/Test": 5
+      }
+    },
+    {
+      "id": 9,
+      "title": "Aus der Welt der Wirtschaft",
+      "en": "From the World of Business & Economy",
+      "ar": "من عالم الاقتصاد والأعمال",
+      "pages": "S. 185–208",
+      "startPage": 185,
+      "endPage": 208,
+      "pageCount": 24,
+      "loesungPage": 309,
+      "chars": 55584,
+      "umlauts": 716,
+      "objectives": [
+        "Gruppenarbeit: Ideen für eine neue Firma",
+        "Aus der Welt der Wirtschaft",
+        "Über Ideen für eine eigene Firma diskutieren",
+        "Hör- und Lesetexte zu den Themen Kurzbeschrei-",
+        "bungen von Start-ups, Überleben in der Start-up-",
+        "Welt, Regeln für berufliches Netzwerken und",
+        "Computer in Bewerbungsverfahren verstehen und",
+        "Über Start-up-Unternehmen und verschiedene"
+      ],
+      "units": [
+        {
+          "num": 4,
+          "title": "Strukturen: Das Agens im Passivsatz",
+          "page": 188,
+          "skills": [
+            "Lesen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 5,
+          "title": "Strukturen: Umformung von Aktivsätzen in Passivsätze",
+          "page": 188,
+          "skills": [
+            "Lesen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 6,
+          "title": "Überleben in der Start-up-Welt",
+          "page": 189,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 7,
+          "title": "Strukturen: Verschiedene Präpositionen",
+          "page": 191,
+          "skills": [
+            "Lesen",
+            "Grammatik",
+            "Wortschatz"
+          ]
+        },
+        {
+          "num": 8,
+          "title": "Marketing für ein neues Produkt",
+          "page": 192,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 9,
+          "title": "Berufliche E-Mails",
+          "page": 193,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 10,
+          "title": "Regeln für erfolgreiches berufliches Netzwerken",
+          "page": 194,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 11,
+          "title": "Textarbeit",
+          "page": 196,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 12,
+          "title": "Smalltalk",
+          "page": 197,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 13,
+          "title": "Strukturen: Redepartikeln",
+          "page": 198,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 14,
+          "title": "Bewerbungsgespräche",
+          "page": 199,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 15,
+          "title": "Bewerbungsgespräch mit einem Computer",
+          "page": 200,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Vertiefungsteil (Kapitel 9)",
+          "page": 201,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Abschlusstest (Kapitel 9)",
+          "page": 205,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Übersichten (Kapitel 9)",
+          "page": 206,
+          "skills": [
+            "Wortschatz"
+          ]
+        }
+      ],
+      "skillCounts": {
+        "Lesen": 19,
+        "Hören": 9,
+        "Schreiben": 7,
+        "Wortschatz": 10,
+        "Sprechen": 12,
+        "Grammatik": 10,
+        "Prüfung/Test": 5
+      }
+    },
+    {
+      "id": 10,
+      "title": "Wünsche, Träume und die Wirklichkeit",
+      "en": "Wishes, Dreams and Reality",
+      "ar": "الأمنيات والأحلام والواقع",
+      "pages": "S. 209–228",
+      "startPage": 209,
+      "endPage": 228,
+      "pageCount": 20,
+      "loesungPage": 312,
+      "chars": 49896,
+      "umlauts": 764,
+      "objectives": [
+        "Wünsche, Träume und die",
+        "Über Wünsche und Träume sprechen",
+        "Eine kleine Geschichte über das Träumen schreiben",
+        "Hör- und Lesetexte zu den Themen Träume verwirk-",
+        "lichen, Tipps für das jüngere Ich, Influencer und",
+        "Smarthome verstehen und wiedergeben",
+        "Eine E-Mail mit Ratschlägen für eine Freundin/einen",
+        "Diskussionen über Traumberufe, Influencer und"
+      ],
+      "units": [
+        {
+          "num": 1,
+          "title": "Interview: Persönliche Wünsche und Träume",
+          "page": 209,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 2,
+          "title": "Wünsche und Träume verwirklichen",
+          "page": 210,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 3,
+          "title": "Strukturen: Temporalsätze",
+          "page": 211,
+          "skills": [
+            "Lesen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 4,
+          "title": "Wissenschaftliche Untersuchung",
+          "page": 212,
+          "skills": [
+            "Lesen",
+            "Sprechen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 7,
+          "title": "Traumberufe",
+          "page": 214,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 8,
+          "title": "Traumberufe in den Medien",
+          "page": 214,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 10,
+          "title": "Strukturen: Adjektive und ihre Ergänzungen",
+          "page": 217,
+          "skills": [
+            "Lesen",
+            "Sprechen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 11,
+          "title": "Gruppenarbeit: Technikträume",
+          "page": 218,
+          "skills": [
+            "Lesen",
+            "Sprechen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 12,
+          "title": "Große Erwartungen",
+          "page": 218,
+          "skills": [
+            "Lesen",
+            "Sprechen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 13,
+          "title": "Textarbeit",
+          "page": 218,
+          "skills": [
+            "Lesen",
+            "Sprechen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 20,
+          "title": "Waschmaschinen, die selbstständig über Face-",
+          "page": 218,
+          "skills": [
+            "Lesen",
+            "Sprechen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 14,
+          "title": "Smarte Geräte",
+          "page": 219,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 15,
+          "title": "Smarthome - Vorteile und Risiken",
+          "page": 219,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 16,
+          "title": "Textarbeit",
+          "page": 220,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 17,
+          "title": "Forumsbeitrag:",
+          "page": 220,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Schreiben"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Vertiefungsteil (Kapitel 10)",
+          "page": 221,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Abschlusstest (Kapitel 10)",
+          "page": 225,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Übersichten (Kapitel 10)",
+          "page": 226,
+          "skills": [
+            "Wortschatz"
+          ]
+        }
+      ],
+      "skillCounts": {
+        "Lesen": 14,
+        "Hören": 6,
+        "Schreiben": 5,
+        "Sprechen": 15,
+        "Grammatik": 11,
+        "Wortschatz": 6,
+        "Prüfung/Test": 5
+      }
+    },
+    {
+      "id": 11,
+      "title": "Mensch und Natur",
+      "en": "Humans and Nature",
+      "ar": "الإنسان والطبيعة",
+      "pages": "S. 229–250",
+      "startPage": 229,
+      "endPage": 250,
+      "pageCount": 22,
+      "loesungPage": 316,
+      "chars": 49583,
+      "umlauts": 781,
+      "objectives": [
+        "Über Tiere, ihre Fähigkeiten und Verhaltensweisen",
+        "Hör- und Lesetexte zu den Themen Intelligente",
+        "Tiere, Artensterben, Umwelttipps für Privatpersonen,",
+        "Naturschutz als Beruf und Naturschutzgebiete",
+        "verstehen und wiedergeben",
+        "Einen Forumsbeitrag zum Thema Artenschutz",
+        "Diskussionen über verschiedene Umweltthemen",
+        "Eine Fotoauswahl treffen und begründen"
+      ],
+      "units": [
+        {
+          "num": 3,
+          "title": "Der Kampf der Tiere ums Überleben",
+          "page": 231,
+          "skills": [
+            "Lesen",
+            "Hören"
+          ]
+        },
+        {
+          "num": 4,
+          "title": "Textarbeit",
+          "page": 232,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 5,
+          "title": "Strukturen: Vorgänge und Zustände im Passiv",
+          "page": 233,
+          "skills": [
+            "Lesen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 9,
+          "title": "Textarbeit",
+          "page": 236,
+          "skills": [
+            "Lesen",
+            "Hören"
+          ]
+        },
+        {
+          "num": 10,
+          "title": "Podiumsgespräch zum Thema Umweltschutz",
+          "page": 236,
+          "skills": [
+            "Lesen",
+            "Hören"
+          ]
+        },
+        {
+          "num": 11,
+          "title": "Pro-und-Kontra-Diskussion: Lösungen für Umweltprobleme",
+          "page": 237,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 12,
+          "title": "Strukturen: Funktionen von werden",
+          "page": 238,
+          "skills": [
+            "Lesen",
+            "Grammatik",
+            "Wortschatz"
+          ]
+        },
+        {
+          "num": 13,
+          "title": "Naturschutz als Beruf",
+          "page": 239,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 14,
+          "title": "Strukturen: Nomen mit präpositionaler Ergänzung",
+          "page": 240,
+          "skills": [
+            "Lesen",
+            "Grammatik",
+            "Wortschatz"
+          ]
+        },
+        {
+          "num": 15,
+          "title": "Naturschutzgebiete",
+          "page": 240,
+          "skills": [
+            "Lesen",
+            "Grammatik",
+            "Wortschatz"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Vertiefungsteil (Kapitel 11)",
+          "page": 241,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Abschlusstest (Kapitel 11)",
+          "page": 245,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Übersichten (Kapitel 11)",
+          "page": 246,
+          "skills": [
+            "Wortschatz"
+          ]
+        },
+        {
+          "num": 1,
+          "title": "Freizeit",
+          "page": 249,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Wortschatz"
+          ]
+        },
+        {
+          "num": 2,
+          "title": "Fernsehen als Lieblingsbeschäftigung in der Freizeit",
+          "page": 250,
+          "skills": [
+            "Lesen",
+            "Sprechen"
+          ]
+        }
+      ],
+      "skillCounts": {
+        "Lesen": 17,
+        "Hören": 7,
+        "Schreiben": 3,
+        "Sprechen": 9,
+        "Grammatik": 12,
+        "Wortschatz": 8,
+        "Prüfung/Test": 5
+      }
+    },
+    {
+      "id": 12,
+      "title": "Freizeit und Medien",
+      "en": "Leisure and Media",
+      "ar": "أوقات الفراغ ووسائل الإعلام",
+      "pages": "S. 251–270",
+      "startPage": 251,
+      "endPage": 270,
+      "pageCount": 20,
+      "loesungPage": 318,
+      "chars": 48417,
+      "umlauts": 588,
+      "objectives": [
+        "Freizeit und Medien",
+        "b Lesen Sie den Text.",
+        "Krimiserien: Das Fernsehen und die Realität",
+        "gal wo es läuft, über Kabel, Satellit oder",
+        "Internet, auf dem Fernseher, Computer,",
+        "Tablet oder Smartphone, linear im klassischen",
+        "Fernsehprogramm oder abrufbar in Mediathe-",
+        "5 ken oder auf Streamingportalen, Fernsehen ist"
+      ],
+      "units": [
+        {
+          "num": 1,
+          "title": "Krimiserien",
+          "page": 251,
+          "skills": [
+            "Lesen"
+          ]
+        },
+        {
+          "num": 10,
+          "title": "Rechte zur Ubertragung von Sportveranstaltun-",
+          "page": 251,
+          "skills": [
+            "Lesen"
+          ]
+        },
+        {
+          "num": 20,
+          "title": "Anzahl der „Fernsehtoten\" übersteigt die Zahl",
+          "page": 251,
+          "skills": [
+            "Lesen"
+          ]
+        },
+        {
+          "num": 30,
+          "title": "Beispiel die Anzahl der Interessenten am Mas-",
+          "page": 251,
+          "skills": [
+            "Lesen"
+          ]
+        },
+        {
+          "num": 12,
+          "title": "Freizeit und Medien",
+          "page": 252,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 7,
+          "title": "Textarbeit: Wortschatz",
+          "page": 254,
+          "skills": [
+            "Lesen",
+            "Wortschatz"
+          ]
+        },
+        {
+          "num": 10,
+          "title": "Expertenmeinungen zum digitalen Fasten",
+          "page": 257,
+          "skills": [
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 11,
+          "title": "Der Kopf ist voll",
+          "page": 257,
+          "skills": [
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 12,
+          "title": "Informationskanäle",
+          "page": 258,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 13,
+          "title": "Nachrichten",
+          "page": 258,
+          "skills": [
+            "Lesen",
+            "Hören",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 14,
+          "title": "Textarbeit",
+          "page": 259,
+          "skills": [
+            "Lesen",
+            "Grammatik",
+            "Wortschatz"
+          ]
+        },
+        {
+          "num": 15,
+          "title": "Strukturen: Der Konjunktiv I (Vergangenheit)",
+          "page": 259,
+          "skills": [
+            "Lesen",
+            "Grammatik",
+            "Wortschatz"
+          ]
+        },
+        {
+          "num": 16,
+          "title": "Präsentation von Nachrichten",
+          "page": 261,
+          "skills": [
+            "Lesen",
+            "Sprechen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 17,
+          "title": "Strukturen: Nomen-Verb-Verbindungen",
+          "page": 261,
+          "skills": [
+            "Lesen",
+            "Sprechen",
+            "Grammatik"
+          ]
+        },
+        {
+          "num": 18,
+          "title": "Medien und Politik",
+          "page": 262,
+          "skills": [
+            "Lesen",
+            "Schreiben",
+            "Sprechen"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Vertiefungsteil (Kapitel 12)",
+          "page": 263,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Abschlusstest (Kapitel 12)",
+          "page": 267,
+          "skills": [
+            "Prüfung/Test"
+          ]
+        },
+        {
+          "num": 99,
+          "title": "Übersichten (Kapitel 12)",
+          "page": 268,
+          "skills": [
+            "Wortschatz"
+          ]
+        }
+      ],
+      "skillCounts": {
+        "Lesen": 14,
+        "Schreiben": 5,
+        "Sprechen": 7,
+        "Wortschatz": 10,
+        "Hören": 4,
+        "Grammatik": 10,
+        "Prüfung/Test": 5
+      }
+    }
+  ],
+  "grammarIndex": [
+    {
+      "topic": "Verben",
+      "page": 281
+    },
+    {
+      "topic": "Zeitformen der Verben",
+      "page": 281
+    },
+    {
+      "topic": "Mischverben",
+      "page": 281
+    },
+    {
+      "topic": "Präsens (Verbstamm, manchmal mit Vokalwechsel + Endung)",
+      "page": 281
+    },
+    {
+      "topic": "Modalverben",
+      "page": 282
+    },
+    {
+      "topic": "Modalverben in der Grundbedeutung: Präsens, Präteritum, Perfekt",
+      "page": 282
+    },
+    {
+      "topic": "Präsens",
+      "page": 282
+    },
+    {
+      "topic": "Reflexive und teilreflexive Verben",
+      "page": 283
+    },
+    {
+      "topic": "Reflexive Verben",
+      "page": 283
+    },
+    {
+      "topic": "Reflexivpronomen.",
+      "page": 283
+    },
+    {
+      "topic": "Teilreflexive Verben",
+      "page": 283
+    },
+    {
+      "topic": "Reflexivpronomen",
+      "page": 283
+    },
+    {
+      "topic": "Akkusativobjekt",
+      "page": 283
+    },
+    {
+      "topic": "Verben im Passiv",
+      "page": 283
+    },
+    {
+      "topic": "Ich freue mich.",
+      "page": 283
+    },
+    {
+      "topic": "Konjunktiv 11",
+      "page": 284
+    },
+    {
+      "topic": "Zeitformen: Aktiv",
+      "page": 284
+    },
+    {
+      "topic": "Konjunktiv 11 - Gegenwart",
+      "page": 284
+    },
+    {
+      "topic": "Hilfsverben:",
+      "page": 284
+    },
+    {
+      "topic": "Ich hätte gern Geld.",
+      "page": 284
+    },
+    {
+      "topic": "Ich wäre gern gesund.",
+      "page": 284
+    },
+    {
+      "topic": "Ich würde gern in den Urlaub fahren.",
+      "page": 284
+    },
+    {
+      "topic": "Ich würde gern weniger arbeiten.",
+      "page": 284
+    },
+    {
+      "topic": "Ich würde mir gern ein Elektroauto kaufen.",
+      "page": 284
+    },
+    {
+      "topic": "Konjunktiv I",
+      "page": 285
+    },
+    {
+      "topic": "Konjunktiv I - Gegenwart",
+      "page": 285
+    },
+    {
+      "topic": "Der Politiker sagte,",
+      "page": 285
+    },
+    {
+      "topic": "Gebrauch",
+      "page": 285
+    },
+    {
+      "topic": "Konjunktiv I — Vergangenheit",
+      "page": 285
+    },
+    {
+      "topic": "Verben mit präpositionaler Ergänzung",
+      "page": 286
+    },
+    {
+      "topic": "Aussagesätze",
+      "page": 286
+    },
+    {
+      "topic": "Fragesätze",
+      "page": 286
+    },
+    {
+      "topic": "Infinitivkonstruktion",
+      "page": 286
+    },
+    {
+      "topic": "Nomengruppe",
+      "page": 286
+    },
+    {
+      "topic": "Kasus der Nomen",
+      "page": 286
+    },
+    {
+      "topic": "Ich warte auf das Gepäck.",
+      "page": 286
+    },
+    {
+      "topic": "Ich warte auf den Hausmeister.",
+      "page": 286
+    },
+    {
+      "topic": "Worauf wartest du? (Sache)",
+      "page": 286
+    },
+    {
+      "topic": "Besondere maskuline Nomen: Die n-Deklination",
+      "page": 287
+    },
+    {
+      "topic": "Nominativ",
+      "page": 287
+    },
+    {
+      "topic": "Akkusativ",
+      "page": 287
+    },
+    {
+      "topic": "Genitiv",
+      "page": 287
+    },
+    {
+      "topic": "Kunden",
+      "page": 287
+    },
+    {
+      "topic": "Nomen mit präpositionaler Ergänzung",
+      "page": 288
+    },
+    {
+      "topic": "Nomen mit Präposition + Dativ",
+      "page": 288
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+    "sourceFile":  "D:\\Gemini Folder\\Spektrum Deutsch B2 - 2021.pdf",
+    "totalPages":  321,
+    "processed":  321,
+    "okPages":  321,
+    "emptyPages":  0,
+    "failedPages":  0,
+    "emptyList":  [
+
+                  ],
+    "failedList":  [
+
+                   ],
+    "totalChars":  922860,
+    "totalUmlauts":  165,
+    "coveragePct":  100,
+    "completedAt":  "2026-12-27T15:42:14.6061961+02:00"
+}
