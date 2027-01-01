@@ -17,7 +17,7 @@ function test(name, fn) {
   }
 }
 
-console.log('=== SPEKTRUM DEUTSCH B2 — AUTOMATED QA, SECURITY & PERFORMANCE SUITE (v3.2) ===');
+console.log('=== SPEKTRUM DEUTSCH B2 — AUTOMATED QA, SECURITY & PERFORMANCE SUITE (v3.3) ===');
 
 const kb = JSON.parse(fs.readFileSync(path.join(repoDir, 'data', 'spektrum_b2_kb_321.json'), 'utf8'));
 const tracker = JSON.parse(fs.readFileSync(path.join(repoDir, 'data', 'ingestion_tracker.json'), 'utf8'));
@@ -88,7 +88,7 @@ test('2.2 Complete B2 content: 36 trilingual grammar modules, 100 verbs, 30 mock
 });
 
 test('2.3 V3.1+ Wortschatz contextual sentences: 100% coverage (1,142/1,142), clean DE/EN/AR & source provenance', () => {
-  assert.strictEqual(DATA.meta?.version, '3.2.0', 'Expected DATA.meta.version === 3.2.0');
+  assert.strictEqual(DATA.meta?.version, '3.3.0', 'Expected DATA.meta.version === 3.3.0');
   let missing = 0, badTier = 0, dblPunct = 0, fffd = 0, pres = 0, unbal = 0;
   for (const v of DATA.vocab) {
     if (!v.exDe || !v.exEn || !v.exAr || !v.exSrc) missing++;
@@ -108,7 +108,7 @@ test('2.3 V3.1+ Wortschatz contextual sentences: 100% coverage (1,142/1,142), cl
   assert.strictEqual(unbal, 0, `${unbal} unbalanced parens in Arabic examples`);
 });
 
-test('2.4 V3.2 Enriched Grammatik: 36/36 deep trilingual explanations, steps, Falsch→Richtig, Arabic examples & strict trusted-resource allowlist', () => {
+test('2.4 V3.2+ Enriched Grammatik: 36/36 deep trilingual explanations, steps, Falsch→Richtig, Arabic examples & strict trusted-resource allowlist', () => {
   const allowedHosts = new Set((DATA.references || []).map(r => new URL(r.url).hostname));
   let fffd = 0, pres = 0, unbal = 0, badHost = 0, missingExAr = 0;
   for (const g of DATA.grammar) {
@@ -157,22 +157,29 @@ test('3.3 V3.1 Wortschatz UI, trusted references & Anki CSV export verified', ()
   assert.ok((DATA.references?.length || 0) >= 5, 'Expected >=5 trusted references in DATA.references');
 });
 
-test('3.4 V3.2 Phone-compatible scrolling & enriched Grammatik UI verified', () => {
+test('3.4 V3.3 Mobile-Below-Kapitel Tabs, Built-In Inline Page Scroller (Zero Floating Widget) & Enriched Grammatik UI verified', () => {
+  const chIdx = html.indexOf('id="chapterBar"');
+  const mobIdx = html.indexOf('id="mobileNavTabs"');
+  const appIdx = html.indexOf('id="appView"');
+  const scrIdx = html.indexOf('id="pageScrollBar"');
+  assert.ok(chIdx > 0 && mobIdx > chIdx && appIdx > mobIdx && scrIdx > appIdx, 'Expected DOM order: chapterBar → mobileNavTabs → appView → pageScrollBar');
+  assert.ok(!html.includes('id="mobileScrollFab"'), 'Floating scroll widget (#mobileScrollFab) must be removed');
   for (const needle of [
     'id="scrollProgressBar"',
-    'id="mobileScrollFab"',
-    'id="btnScrollTop"',
-    'id="btnScrollDown"',
+    'id="btnPageScrollTop"',
+    'id="btnPageScrollBottom"',
     'function safeScrollTo(',
-    'function safeScrollIntoView(',
     'gram-toc-strip',
     'gram-deep',
     'btnToggleAllGramDeep',
-    '-webkit-overflow-scrolling: touch',
-    'scroll-snap-type: x proximity',
-    'v3.2'
+    'prefers-reduced-motion: reduce',
+    'class="skip-link"',
+    'og:title',
+    'rel="canonical"',
+    'content-visibility: auto',
+    'v3.3'
   ]) {
-    assert.ok(html.includes(needle), `Missing v3.2 marker: ${needle}`);
+    assert.ok(html.includes(needle), `Missing v3.3 marker: ${needle}`);
   }
 });
 
