@@ -88,7 +88,7 @@ test('2.2 Complete B2 content: 36 trilingual grammar modules, 100 verbs, 30 mock
 });
 
 test('2.3 V3.1+ Wortschatz contextual sentences: 100% coverage (1,142/1,142), clean DE/EN/AR & source provenance', () => {
-  assert.strictEqual(DATA.meta?.version, '3.3.0', 'Expected DATA.meta.version === 3.3.0');
+  assert.strictEqual(DATA.meta?.version, '3.3.1', 'Expected DATA.meta.version === 3.3.1');
   let missing = 0, badTier = 0, dblPunct = 0, fffd = 0, pres = 0, unbal = 0;
   for (const v of DATA.vocab) {
     if (!v.exDe || !v.exEn || !v.exAr || !v.exSrc) missing++;
