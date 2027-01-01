@@ -17,7 +17,7 @@ function test(name, fn) {
   }
 }
 
-console.log('=== SPEKTRUM DEUTSCH B2 — AUTOMATED QA, SECURITY & PERFORMANCE SUITE (v3.3) ===');
+console.log('=== SPEKTRUM DEUTSCH B2 — AUTOMATED QA, SECURITY & PERFORMANCE SUITE (v3.4) ===');
 
 const kb = JSON.parse(fs.readFileSync(path.join(repoDir, 'data', 'spektrum_b2_kb_321.json'), 'utf8'));
 const tracker = JSON.parse(fs.readFileSync(path.join(repoDir, 'data', 'ingestion_tracker.json'), 'utf8'));
@@ -88,7 +88,7 @@ test('2.2 Complete B2 content: 36 trilingual grammar modules, 100 verbs, 30 mock
 });
 
 test('2.3 V3.1+ Wortschatz contextual sentences: 100% coverage (1,142/1,142), clean DE/EN/AR & source provenance', () => {
-  assert.strictEqual(DATA.meta?.version, '3.3.1', 'Expected DATA.meta.version === 3.3.1');
+  assert.strictEqual(DATA.meta?.version, '3.4.0', 'Expected DATA.meta.version === 3.4.0');
   let missing = 0, badTier = 0, dblPunct = 0, fffd = 0, pres = 0, unbal = 0;
   for (const v of DATA.vocab) {
     if (!v.exDe || !v.exEn || !v.exAr || !v.exSrc) missing++;
@@ -138,6 +138,24 @@ test('2.4 V3.2+ Enriched Grammatik: 36/36 deep trilingual explanations, steps, F
 });
 
 // 3. Application & JS Syntax Validation
+
+test('2.5 V3.4 Trilingual Translation Engine: >=300 curated lemmas, clean Arabic, smart desktop popover & phrase/sentence support', () => {
+  const dict = DATA.lemmaDict || {};
+  const keys = Object.keys(dict);
+  assert(keys.length >= 300, `Expected >= 300 curated lemmaDict entries, got ${keys.length}`);
+  let badAr = 0;
+  for (const [k, v] of Object.entries(dict)) {
+    assert(v.en && v.ar, `Missing EN/AR for lemma ${k}`);
+    if (/[\uFFFD\uFB50-\uFDFF\uFE70-\uFEFF]/.test(v.ar)) badAr++;
+  }
+  assert(badAr === 0, `Found ${badAr} broken Arabic entries in lemmaDict`);
+  assert(html.includes('id="wordPopover"'), 'Missing desktop #wordPopover');
+  assert(html.includes('id="selTooltip"'), 'Missing phrase/sentence selection #selTooltip');
+  assert(html.includes('TRANSLATE_ENGINE'), 'Missing TRANSLATE_ENGINE');
+  assert(html.includes('lookupPhraseOrSentence'), 'Missing lookupPhraseOrSentence');
+  assert(html.includes('speakDESlow'), 'Missing 0.75x slow pronunciation helper');
+});
+
 test('3.1 Embedded JavaScript compiles cleanly with zero syntax errors', () => {
   const m = html.match(/<script[^>]*>([\s\S]*?)<\/script>/);
   assert.ok(m, 'Missing <script> block');
