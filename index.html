@@ -764,7 +764,7 @@ button, a, .btn, .chip, .ch-pill, .ctrl-pill, .nav-btn, .btab, .opt-btn, summary
       <div class="brand-badge">B2</div>
       <div class="brand-text">
         <div class="brand-title">Spektrum Deutsch B2</div>
-        <div class="brand-sub">Komplett · Kapitel 1–12</div>
+        <div class="brand-sub">Komplett · Kapitel 1–12 · <strong>v3.3.0</strong></div>
       </div>
     </div>
     <nav class="nav-list" id="sidebarNav"></nav>
@@ -789,6 +789,7 @@ button, a, .btn, .chip, .ch-pill, .ctrl-pill, .nav-btn, .btab, .opt-btn, summary
     <footer id="pageScrollBar" class="page-scroll-bar no-print" role="region" aria-label="Seiten-Navigation">
       <div class="page-scroll-meta">
         <span class="pill pill-blue" id="pageScrollViewLabel">Dashboard</span>
+        <span class="pill" style="font-size:11px;opacity:0.85;">v3.3.0</span>
         <span class="page-scroll-pct" id="pageScrollPct">0%</span>
       </div>
       <div class="page-scroll-actions">
@@ -1312,7 +1313,7 @@ function renderDashboard() {
     <section class="hero">
       <div>
         <div style="font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;opacity:.88;">SCHUBERT-Verlag · Gesamtausgabe B2 (DE · EN · AR)</div>
-        <h1>Spektrum Deutsch B2 — ${isAllChaptersSelected() ? 'Komplett (Kapitel 1–12)' : esc(formatSelectedChaptersLabel())}</h1>
+        <h1>Spektrum Deutsch B2 — ${isAllChaptersSelected() ? 'Komplett (Kapitel 1–12)' : esc(formatSelectedChaptersLabel())} <span class="pill" style="background:rgba(255,255,255,0.2);color:#fff;border:1px solid rgba(255,255,255,0.35);font-size:11px;vertical-align:middle;margin-left:6px;">v3.3.0</span></h1>
         <p>Aktive Auswahl: <strong>${esc(scopeTitle)}</strong> · ${selGram.length} Grammatik-Module (DE/EN/AR), ${selVocab.length} QC-geprüfte Wortlisten-Einträge, ${selVerbs.length} passende Top-Verben und ${selDrillsCount}+ Übungen. Wählen Sie oben beliebig viele Kapitel gemeinsam aus.</p>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
@@ -1485,7 +1486,7 @@ function renderGrammar() {
   return `
     <div class="card-head">
       <div>
-        <h1 style="margin:0;font-size:22px;">Grammatik & B2-Satzbau (${list.length} Module · ${esc(formatSelectedChaptersLabel())}) <span class="pill pill-green" style="font-size:11px;vertical-align:middle;">v3.2 · Vertiefung</span></h1>
+        <h1 style="margin:0;font-size:22px;">Grammatik & B2-Satzbau (${list.length} Module · ${esc(formatSelectedChaptersLabel())}) <span class="pill pill-green" style="font-size:11px;vertical-align:middle;">v3.3 · Vertiefung</span></h1>
         <p style="margin:4px 0 0;color:var(--text-muted);font-size:14px;">Nach Kapitel gruppiert — Strukturformel, dreisprachige Regel & Schritt-für-Schritt-Vertiefung (DE · EN · AR), Fehler-Korrektur, Feldermodell & geprüfte Fachreferenzen.</p>
       </div>
       <button class="btn btn-sm" id="btnToggleAllGramDeep">${gramAllExpanded ? '▲ Alle einklappen' : '▼ Alle Vertiefungen öffnen'}</button>
