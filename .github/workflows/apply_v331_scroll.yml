@@ -1,0 +1,25 @@
+name: Apply v3.3.1 Mouse-Wheel Scroll Fix
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Unpack and test
+        run: |
+          python3 -c "import base64, gzip, json; d=json.loads(gzip.decompress(base64.b64decode(open('v331_bundle_gz_b64.txt').read()))); [open(k,'w',encoding='utf-8').write(v) for k,v in d.items()]"
+          rm -f v331_bundle_gz_b64.txt
+          node tests/run_tests.mjs
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "fix(scroll): enable universal whole-page mouse-wheel scrolling (v3.3.1)"
+          git push origin main
